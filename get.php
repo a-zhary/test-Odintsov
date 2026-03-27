@@ -18,14 +18,8 @@ if (isset($_POST['get'])) {
 
     $json = $_POST['arr'];
 
-    $get = UNI::get('YOU_MySQL_CODE'); // Предположим есть таблица "table". Впишите сюда MySQL запрос чтобы получить колонки (id, name и date)
-    //$arr['table'] = $get;
-
-    $json['table'] = [
-        'id' => 1,
-        'name' => 'new',
-        'date' => '2022.05.16'
-    ]; // Т.к. таблица предполагаемая, то симулируем.
+    $get = UNI::get('SELECT id, name, date FROM table');
+    $json['table'] = $get;
 
     $json['imgs'] = [
         "https://omycod.ru/page/test/img/2.jpg",
@@ -33,7 +27,7 @@ if (isset($_POST['get'])) {
         "https://omycod.ru/page/test/img/4.jpg"
     ];
 
-    echo true; // в echo верните ответом $json в json формате
+    echo json_encode($json);
 } else if (isset($_POST['someget'])) {
 
     echo false;

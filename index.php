@@ -72,7 +72,7 @@
 
             <br><br>
 
-            <input type="button" id="pushMe" onclick="Example()" value="+ Добавить изображения" style="padding: 12px 24px; font-size: 18px;">
+            <input type="button" id="pushMe" value="+ Добавить изображения" style="padding: 12px 24px; font-size: 18px;">
 
             <br><br>
 
