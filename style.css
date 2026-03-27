@@ -1,0 +1,52 @@
+body {
+    background: #333;
+    color: #FFF;
+    margin: 0px;
+    font-family: 'Arial', Times, serif;
+}
+
+div {
+    position: relative;
+}
+
+#content {
+    font-size: 16px;
+}
+
+#content a {
+    color: #79C;
+    fill: #79C;
+}
+
+#content p {
+    margin: 10px 0;
+}
+
+#content .example {
+    color: #3C0;
+}
+
+#content .grid {
+    background: rgba(255, 255, 200, 0.5);
+}
+
+#content .item {
+    display: inline-block;
+    background: rgba(200, 255, 255, 0.5);
+    box-shadow: 0 0 0 3px #000;
+}
+
+#content .item .div {
+    width: 160px;
+    height: 120px;
+    overflow: hidden;
+    background: #930;
+}
+
+#content .item img {
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    width: 100%;
+    max-width: 500px;
+}
